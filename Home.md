@@ -1,1 +1,1 @@
-Welcome to the Mutuals wiki!
+Welcome to the InstaTools wiki!
